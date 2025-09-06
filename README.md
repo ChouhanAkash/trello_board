@@ -1,8 +1,59 @@
-# React + Vite
+# 📝 Trello Board Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Trello Board Clone** built with **React** for task management using drag-and-drop functionality.  
+This project allows users to create boards, add lists, and manage tasks in a visually organized way.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Create and manage boards
+- Add task lists (To Do, In Progress, Done, etc.)
+- Add and move tasks between lists
+- Drag-and-drop support for smooth task organization
+- Responsive design for all screen sizes
+
+---
+
+## 🛠️ Tech Stack
+- **React.js** – Component-based UI
+- **React DnD / Drag-and-Drop** – For task movement
+- **CSS / Tailwind (if applied)** – Styling and layout
+
+---
+
+## 📂 Project Structure
+trello_board/
+│-- src/
+│ │-- components/ # Reusable UI components
+│ │-- pages/ # Board and Task views
+│ │-- App.js # Root component
+│ │-- index.js # Entry point
+│-- public/
+│-- package.json
+
+
+---
+
+## 📦 Installation
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/ChouhanAkash/trello_board.git
+
+
+Navigate to the project folder
+
+cd trello_board
+
+
+Install dependencies
+
+npm install
+
+
+Run the project
+
+npm start
+
+### Demo Link
+https://trellodash.netlify.app/
